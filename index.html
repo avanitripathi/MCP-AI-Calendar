@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>AI Calendar Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+
+    <header class="topbar">
+
+        <div class="left-header">
+
+            <h1>AI Calendar Assistant</h1>
+
+        </div>
+
+        <div class="center-header">
+
+            <button class="today-btn">Today</button>
+
+            <button class="arrow">&#10094;</button>
+
+            <button class="arrow">&#10095;</button>
+
+            <h2 id="current-date"></h2>
+
+        </div>
+
+        <div class="right-header">
+
+            <button class="view-btn">Day ▼</button>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN -->
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h3>My Calendar</h3>
+
+        </aside>
+
+        <!-- CALENDAR -->
+
+        <main class="calendar">
+
+            <div class="day-header">
+
+                <div class="day-label">
+
+                    <span id="weekday"></span>
+
+                </div>
+
+            </div>
+
+            <div class="calendar-body">
+
+                <div class="time-column">
+
+                    <div>8 AM</div>
+                    <div>9 AM</div>
+                    <div>10 AM</div>
+                    <div>11 AM</div>
+                    <div>12 PM</div>
+                    <div>1 PM</div>
+                    <div>2 PM</div>
+                    <div>3 PM</div>
+                    <div>4 PM</div>
+                    <div>5 PM</div>
+                    <div>6 PM</div>
+                    <div>7 PM</div>
+                    <div>8 PM</div>
+
+                </div>
+
+                <div id="events-column">
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

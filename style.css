@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#202124;
+}
+
+/* ---------- TOP BAR ---------- */
+
+.topbar{
+
+    height:78px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 36px;
+
+    background:white;
+
+    border-bottom:1px solid #e8eaed;
+
+}
+
+.left-header h1{
+
+    font-size:30px;
+    font-weight:700;
+
+}
+
+.center-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+.today-btn,
+.arrow,
+.view-btn{
+
+    background:white;
+
+    border:1px solid #dadce0;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    padding:10px 18px;
+
+    font-size:15px;
+
+    transition:.2s;
+
+}
+
+.today-btn:hover,
+.arrow:hover,
+.view-btn:hover{
+
+    background:#f1f3f4;
+
+}
+
+.arrow {
+
+    width: 42px;
+
+    height: 42px;
+
+    padding: 0;
+
+}
+
+/* ---------- MAIN ---------- */
+
+.container{
+    display:flex;
+
+    height:calc(100vh - 72px);
+
+    margin:28px;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    background:white;
+
+    box-shadow:
+        0 8px 30px rgba(0,0,0,.08);
+}
+
+/* ---------- SIDEBAR ---------- */
+
+.sidebar{
+
+    width:260px;
+
+    background:#fafbfc;
+
+    border-right:1px solid #ececec;
+
+    padding:32px;
+
+}
+
+.sidebar h3{
+
+    font-size:24px;
+    font-weight:700;
+    margin-bottom:30px;
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+.sidebar li{
+
+    padding:12px 0;
+
+    font-size:17px;
+
+}
+
+/* ---------- CALENDAR ---------- */
+
+.calendar{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+/* ---------- DAY HEADER ---------- */
+
+.day-header{
+
+    height:72px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding-left:34px;
+
+    border-bottom:1px solid #ececec;
+
+}
+
+.day-label{
+
+    padding-left:20px;
+
+}
+
+.day-label span{
+
+    color:#5f6368;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+}
+
+/* ---------- BODY ---------- */
+
+.calendar-body{
+
+    flex:1;
+
+    display:flex;
+
+}
+
+/* ---------- TIMES ---------- */
+
+.time-column{
+
+    width:80px;
+
+    border-right:1px solid #dadce0;
+
+}
+
+.time-column div{
+
+    height:80px;
+
+    padding-top:6px;
+
+    text-align:center;
+
+    color:#5f6368;
+
+    border-bottom:1px solid #eeeeee;
+
+    font-size:14px;
+
+}
+
+/* ---------- EVENTS AREA ---------- */
+
+#events-column{
+
+    position:relative;
+
+    flex:1;
+
+}
+
+/* hourly grid */
+
+#events-column::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+        repeating-linear-gradient(
+            to bottom,
+            transparent,
+            transparent 79px,
+            #ececec 80px
+        );
+
+}
+
+/* ---------- EVENT ---------- */
+
+.event{
+
+    position:absolute;
+
+    left:20px;
+
+    width:280px;
+
+    min-height:64px;
+
+    border-radius:12px;
+
+    padding:12px 14px;
+
+    color:white;
+
+    box-shadow:
+
+        0 10px 20px rgba(0,0,0,.18);
+
+    transition:.25s;
+
+}
+
+.event:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+
+        0 14px 30px rgba(0,0,0,.25);
+
+}
+
+.event strong{
+
+    font-size:16px;
+
+    font-weight:700;
+
+}
+
+.event small{
+
+    display:block;
+
+    margin-top:6px;
+
+    font-size:13px;
+
+    opacity:.92;
+
+}
